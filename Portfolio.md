@@ -24,4 +24,5 @@
 ## Projects:
 * Travel App 
 * VCD Website and App 
+* INNC 
 * Heuristic Evaluation - UX 1 final
