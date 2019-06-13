@@ -13,7 +13,8 @@
 ## Design: 
 * Code theme
 * Source Code Pro
-* Color: ![](https://github.com/nikkyhwang/ux-portfolio/blob/master/color.png)
+* Color: 
+  ![](https://github.com/nikkyhwang/ux-portfolio/blob/master/color.png)
 
 
 ## Projects:
